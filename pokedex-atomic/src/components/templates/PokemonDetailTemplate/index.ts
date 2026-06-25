@@ -1,0 +1,1 @@
+export { PokemonDetailTemplate } from './PokemonDetailTemplate';

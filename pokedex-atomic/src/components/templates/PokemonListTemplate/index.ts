@@ -1,0 +1,1 @@
+export { PokemonListTemplate } from './PokemonListTemplate';

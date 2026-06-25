@@ -1,0 +1,1 @@
+export { PokemonDetailPanel } from './PokemonDetailPanel';
